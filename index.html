@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- ================= DASHBOARD ================= -->
+
+    <div class="dashboard">
+<!-- Analytics -->
+<div class="content-section" id="analytics">
+
+    <h2>Analytics Overview</h2>
+
+    <div class="card">
+        <p>Analytics data coming soon...</p>
+    </div>
+
+</div>
+
+<!-- Users -->
+<div class="content-section" id="users">
+
+    <h2>Users Management</h2>
+
+    <div class="card">
+        <p>Manage users here...</p>
+    </div>
+
+</div>
+
+<!-- Products -->
+<div class="content-section" id="products">
+
+    <h2>Products Section</h2>
+
+    <div class="card">
+        <p>Products information coming soon...</p>
+    </div>
+
+</div>
+
+<!-- Orders -->
+<div class="content-section" id="orders">
+
+    <h2>Orders Section</h2>
+
+    <div class="card">
+        <p>Track orders here...</p>
+    </div>
+
+</div>
+
+<!-- Settings -->
+<div class="content-section" id="settings">
+
+    <h2>Settings</h2>
+
+    <div class="card">
+        <p>Dashboard settings coming soon...</p>
+    </div>
+
+</div>
+        <!-- ================= SIDEBAR ================= -->
+
+        <aside class="sidebar">
+
+            <h2>Admin<span>Panel</span></h2>
+
+            <ul>
+
+               <li class="menu-item active" data-section="dashboard">
+    <i class="fas fa-house"></i> Dashboard
+</li>
+
+                <li class="menu-item" data-section="analytics">
+                    <i class="fas fa-chart-line"></i> Analytics
+                </li>
+
+                <li class="menu-item" data-section="users">
+                    <i class="fas fa-users"></i> Users
+                    </li>
+
+                <li class="menu-item" data-section="products">
+                    <i class="fas fa-box"></i> Products
+                </li>
+
+                <li class="menu-item" data-section="orders">
+                    <i class="fas fa-cart-shopping"></i> Orders
+                </li>
+
+                <li class="menu-item" data-section="settings">
+                    <i class="fas fa-gear"></i> Settings
+                </li>
+
+            </ul>
+
+        </aside>
+
+        <!-- ================= MAIN CONTENT ================= -->
+
+        <main class="main-content">
+
+            <!-- Top Navbar -->
+            <div class="topbar">
+
+             <div class="menu-toggle">
+             <i class="fas fa-bars"></i>
+             </div>
+
+             <div class="theme-toggle">
+             <i class="fas fa-moon"></i>
+             </div>
+
+                <h1>Dashboard</h1>
+
+                <div class="profile">
+                    <i class="fas fa-user-circle"></i>
+                </div>
+
+            </div>
+
+            <!-- Statistics Cards -->
+
+
+            <li class="menu-item active" data-section="dashboard"></li>
+            <div class="cards">
+
+                <div class="card">
+                    <h3>Total Users</h3>
+                    <p>1,200</p>
+                </div>
+
+                <div class="card">
+                    <h3>Total Orders</h3>
+                    <p>1,000</p>
+                </div>
+
+                <div class="card">
+                    <h3>Revenue</h3>
+                    <p>₹1,00,000</p>
+                </div>
+
+                <div class="card">
+                    <h3>Growth</h3>
+                    <p>+18%</p>
+                </div>
+
+            </div>
+
+
+            <!-- ================= CHARTS ================= -->
+
+<div class="charts">
+
+    <!-- Sales Chart -->
+    <div class="chart-card">
+
+        <h2>Sales Overview</h2>
+
+        <canvas id="salesChart"></canvas>
+
+    </div>
+
+    <!-- Users Chart -->
+    <div class="chart-card">
+
+        <h2>User Analytics</h2>
+
+        <canvas id="usersChart"></canvas>
+
+    </div>
+
+</div>
+
+            <!-- Recent Orders -->
+            <div class="table-section">
+
+                <h2>Recent Orders</h2>
+
+                <table>
+
+                    <thead>
+
+                        <tr>
+                            <th>Order ID</th>
+                            <th>Customer</th>
+                            <th>Status</th>
+                            <th>Amount</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>#1021</td>
+                            <td>Syed Faizan</td>
+                            <td>Completed</td>
+                            <td>₹1500</td>
+                        </tr>
+
+                        <tr>
+                            <td>#1022</td>
+                            <td>Sarah Khan</td>
+                            <td>Pending</td>
+                            <td>₹7500</td>
+                        </tr>
+
+                        <tr>
+                            <td>#1023</td>
+                            <td>Syed Suleman</td>
+                            <td>Shipped</td>
+                            <td>₹2,500</td>
+                        </tr>
+
+                        <tr>
+                            <td>#1024</td>
+                            <td>Alina Khan</td>
+                            <td>Cancelled</td>
+                            <td>₹5000</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            </div>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
