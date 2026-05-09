@@ -21,19 +21,6 @@ A modern responsive admin dashboard built using HTML, CSS, and JavaScript.
 - JavaScript
 - Chart.js
 
-## Screenshots
-
-### Desktop View
-[Desktop Preview](screenshots/desktop-view-admin-panel.png.png)
-
-### Mobile View 1
-[Mobile Preview](screenshots/mobile-preview-admin-panel1.png.png)
-
-### Mobile View 2
-
-[Mobile Preview](screenshots/mobile-preview-admin-panel2.png.png)
-
-
 ## Author
 
 Syed Faizan
